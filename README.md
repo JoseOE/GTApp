@@ -98,7 +98,7 @@ La web es el panel del dueño y su mostrador; la app es el canal del miembro. Us
 * **Antes de pagar** (obligatorio): advertencia sanitaria si hay suplementos, "¿Confirmas tu compra?" con el desglose de IVA, la forma de pago y quién vende (razón social y RFC), y la casilla de Términos y Aviso de privacidad. El consentimiento viaja en el checkout con `terminosVersion: "1"`. Con esto ya se puede activar `EXIGIR_CONSENTIMIENTO_APP=true` en Render.
 * **Formas de pago** (todas simuladas, no se cobra dinero real):
   * Tarjeta: de contado o a 3, 6, 9 y 12 meses sin intereses con crédito (desde $300, $600, $900 y $1,200).
-  * PayPal: se aprueba en la página del simulador y vuelve a la app por `gymtrack://pago-paypal`; con la cuenta vinculada se paga con solo confirmar.
+  * PayPal: se aprueba en la página de PayPal (sandbox) con una cuenta compradora de prueba y vuelve a la app por `gymtrack://pago-paypal`.
   * Efectivo en tiendas: ficha con código de barras y referencia, válida 72 h (OXXO, 7-Eleven, Walmart, Bodega Aurrerá, Farmacias del Ahorro y Circle K).
 * **Mis pedidos**: "Por recoger" con el QR que escanea recepción, y "Entregado" en cuanto lo entregan. Comprobante en PDF para ver o compartir, enlace por WhatsApp (vence a los 7 días) y reenvío al correo.
 
